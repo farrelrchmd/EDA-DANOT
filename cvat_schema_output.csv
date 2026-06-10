@@ -1,0 +1,6 @@
+extraction_timestamp,project_id,project_name,label_name,label_color,attribute_id,attribute_name,input_type,default_value,allowed_values,is_mutable
+2026-06-09 11:05:01,10,v1.0.0,person,#c06060,9,confidence_level,radio,Tinggi,"Tinggi, Sedang, Rendah",False
+2026-06-09 11:05:01,10,v1.0.0,person,#c06060,12,occlusion_level,radio,None,"None, Low, Partial, Heavy",False
+2026-06-09 11:05:01,10,v1.0.0,person,#c06060,10,pelanggan,checkbox,true,true,False
+2026-06-09 11:05:01,10,v1.0.0,person,#c06060,3,truncated,checkbox,false,false,False
+2026-06-09 11:05:01,10,v1.0.0,person,#c06060,13,truncated_level,radio,None,"None, Low, Partial, Heavy",False
